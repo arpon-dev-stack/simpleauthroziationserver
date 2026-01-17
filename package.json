@@ -1,0 +1,36 @@
+{
+  "name": "simpleauthroziationserver",
+  "version": "1.0.0",
+  "description": "simple authroziation server",
+  "keywords": [
+    "['jwt'",
+    "'express'",
+    "'authentication'",
+    "'authroziation']"
+  ],
+  "homepage": "https://github.com/arpon-dev-stack/simpleauthroziationserver#readme",
+  "bugs": {
+    "url": "https://github.com/arpon-dev-stack/simpleauthroziationserver/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/arpon-dev-stack/simpleauthroziationserver.git"
+  },
+  "license": "MIT",
+  "author": "arpon das",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
